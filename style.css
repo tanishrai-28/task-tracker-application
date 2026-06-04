@@ -1,0 +1,139 @@
+body {
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    /* padding-top: 10px; */
+    margin: 0px;
+    width: 100%;
+    height: 100vh;
+}
+
+.task-content {
+    display: inline-block;
+    border: 1px;
+    word-wrap: break-word;
+    font-size: large;
+}
+
+main {
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.page-title {
+    width: 75%;
+    text-align: center;
+    font-size: xx-large;
+}
+
+#task-list{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.li-container {
+    display: flex;
+    background-color: whitesmoke;
+    align-items: center;
+    height: max-content;
+    justify-content: space-between;
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 4px;
+}
+
+.li-container:hover {
+    background-color: rgb(220, 220, 220);
+}
+
+.tasks {
+    height: 100%;
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.task-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.task-title {
+    word-wrap: break-word;
+    font-size: x-large;
+    font-weight: 200;
+}
+
+.input-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    align-self: flex-end;
+    /* margin-top: 200px; */
+}
+
+#add-btn {
+    width: 8%;
+    height: 40px;
+    border-radius: 10px;
+    background-color: rgb(23, 242, 26);
+}
+
+.complete {
+    background-color: blue;
+}
+
+#input-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.input-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 3px;
+    width: 100%;
+}
+
+#task-title-input {
+    /* width: 90%; */
+    height: 40px;
+    border-radius: 10px;
+    font-size: 16px;
+    padding: 7px 10px;
+}
+
+#task-content-input {
+    border-radius: 10px;
+    font-size: 16px;
+    padding: 7px 10px;
+}
+
+#delete-btn {
+    height: 30px;
+    border-radius: 4px;
+    background-color: rgb(211, 7, 7);
+    color: white;
+}
